@@ -13,3 +13,18 @@
 //3. تدعم التغليف (Encapsulation) لحماية البيانات.
 //4. تجعل تنظيم وتطوير وصيانة البرامج الكبيرة أسهل.
 #endregion
+
+#region Quistion 2
+//Consider the following code:
+
+//a) class shipment is the parent class
+//b) class expressShipment is the child class 
+//c) Tracking Code
+//d) الوراثة أفضل من تكرار نفس الكود في أكثر من Class لأنها:
+//1. Code Reusability: إعادة استخدام الكود بدلاً من كتابته أكثر من مرة.
+//2. Less Code Duplication: تقليل تكرار الأكواد.
+//3. Easy Maintenance: تسهيل تعديل وصيانة البرنامج.
+//4. Extensibility: إمكانية إضافة وظائف جديدة في الـ Child Class.
+
+
+#endregion
